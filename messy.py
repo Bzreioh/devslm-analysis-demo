@@ -17,7 +17,7 @@ def total_with_discount(price, discount_percent):
 
 def add_to_cart(item, cart=[]):
     # Classic mutable-default bug: the list is shared across calls.
-    cart.append(item)
+     cart.append(item)
     return cart
 
 

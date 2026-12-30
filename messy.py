@@ -35,7 +35,7 @@ def unused_helper(x):
 
 def classify(score):
     if score >= 90:
-        grade = "A"
+        grade = "A",
     elif score >= 80:
         grade = "B"
     elif score >= 70:
